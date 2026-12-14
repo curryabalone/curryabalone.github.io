@@ -220,11 +220,62 @@ nav {
     color: var(--text-primary);
 }
 
+.publication-with-thumb {
+    display: flex;
+    gap: 1.25rem;
+    align-items: flex-start;
+}
+
+.publication-thumb {
+    flex: 0 0 200px;
+}
+
+.publication-thumb img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border: 1px solid var(--border-color);
+}
+
+.publication-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.publication-authors a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--border-color);
+    text-underline-offset: 3px;
+}
+
+.publication-authors a:hover {
+    color: var(--accent-color);
+}
+
+@media (max-width: 600px) {
+    .publication-with-thumb {
+        flex-direction: column;
+    }
+
+    .publication-thumb {
+        flex-basis: auto;
+        width: 100%;
+    }
+}
+
 .publication-meta {
     font-size: 0.82rem;
     color: var(--text-secondary);
     font-family: var(--font-sans);
     margin-top: 0.25rem;
+}
+
+.publication-meta a {
+    color: var(--accent-color);
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 .publication-tag {
